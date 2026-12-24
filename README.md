@@ -28,8 +28,8 @@
 
 <div align="center">
   <a href="https://github.com/viniciusmnz">
-    <img height="180" src="https://github-stats-extended.vercel.app/api?username=viniciusmnz&rank_icon=github&theme=midnight-purple">
-    <img height="180" src="https://github-readme-stats-two-nu-4enfq389jr.vercel.app/api/top-langs/?username=viniciusmnz&layout=compact&langs_count=8&theme=midnight-purple&count_private=true">
+    <img height="180" src="https://github-readme-stats-eight-mauve-23.vercel.app/api?username=viniciusmnz&rank_icon=github&theme=midnight-purple&count_private=true&include_all_commits=true">
+    <img height="180" src="https://github-readme-stats-eight-mauve-23.vercel.app/api/top-langs/?username=viniciusmnz&layout=compact&langs_count=8&theme=midnight-purple&count_private=true">
   </a>
 </div>
 
