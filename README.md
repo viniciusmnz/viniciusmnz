@@ -15,7 +15,7 @@
 
 <div align="center" width="100%">
   
-  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=A020F0&width=900&size=22&center=true&lines=I+am+from+Brazil;Pharmacy+student+%26+Full-Stack+Dev;Building+Telegram+bots+%26+self-hosted+tools;Tinkering+with+ESP32%2C+local+LLMs+%26+hardware;Welcome!" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=A020F0&width=900&size=22&center=true&lines=from+Brazil;Pharmacy+student+%26+Full-Stack+Dev;Building+bots+%26+self-hosted+tools;ESP32%2C+local+LLMs+%26+hardware" alt="Typing SVG"/>
 </div>
 
 <br>
